@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rule of Law Club Wrapped 2026</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Playfair+Display:ital,wght@1,500&family=Inter:wght@400;600&display=swap');
+:root{--page:#FAF6ED;--gold:#E4C767;--cream:#FAF6ED;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root{--page:#0F0B1E}}
+*{margin:0;padding:0;box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;background:var(--page);font-family:'Inter',system-ui,sans-serif;overflow:hidden}
+#story{position:relative;height:100%;max-width:480px;margin:0 auto;overflow:hidden;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+#bars{position:absolute;top:calc(env(safe-area-inset-top,0px) + 10px);left:14px;right:14px;display:flex;gap:2px;z-index:5}
+.bar{flex:1;height:3px;border-radius:3px;background:rgba(128,128,128,.4);overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:#fff}
+.bar.done i{width:100%}
+.bar.cur i{width:100%;transition:width 9s linear}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:70px 28px 54px;color:var(--fg,#fff);overflow-y:auto}
+.slide.on{display:flex}
+.slide>*{animation:up .6s both}
+.slide>*:nth-child(2){animation-delay:.12s}.slide>*:nth-child(3){animation-delay:.24s}
+.slide>*:nth-child(4){animation-delay:.36s}.slide>*:nth-child(5){animation-delay:.48s}
+@keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.slide>*{animation:none}.bar.cur i{transition:none}}
+.k{font:600 12px 'Inter',sans-serif;letter-spacing:.22em;text-transform:uppercase;opacity:.8;margin-bottom:16px}
+.big{font:700 clamp(84px,30vw,150px)/.9 'Space Grotesk',sans-serif;letter-spacing:-.04em}
+.big.n{font-size:clamp(64px,22vw,110px)}
+.big.m{font-size:clamp(50px,17vw,88px);line-height:.95}
+.h{font:700 clamp(26px,8.5vw,42px)/1.06 'Space Grotesk',sans-serif;letter-spacing:-.02em;margin-top:10px}
+.p{font-size:16.5px;line-height:1.55;margin-top:18px;opacity:.92;max-width:36ch}
+.p.s{font-size:14.5px;margin-top:14px}
+.chips{display:flex;flex-direction:column;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:10px 13px;font-size:14px;line-height:1.4}
+.chip b{display:block;font-size:13px;letter-spacing:.03em}
+.chip.hero{border-color:var(--gold);background:rgba(228,199,103,.16)}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.tag{border:1px solid rgba(255,255,255,.35);border-radius:100px;padding:5px 11px;font-size:12px}
+.c3 .tag,.c5 .tag{border-color:rgba(30,0,68,.35)}
+.mot{font:italic 500 18px 'Playfair Display',serif;margin-top:22px;color:var(--gold)}
+.rc{background:var(--cream);color:#1E0044;border-radius:6px;padding:16px 16px;margin-top:14px;font:500 13px/1.85 ui-monospace,Menlo,Consolas,monospace}
+.rc div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed rgba(30,0,68,.3)}
+.rc div:last-child{border:0;font-weight:700}
+.opts button{display:block;width:100%;text-align:left;margin-top:9px;padding:12px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.14);color:inherit;font:inherit;font-size:15px}
+.opts button.ok{background:rgba(60,200,120,.4)}.opts button.no{background:rgba(255,90,90,.4)}
+.c1{background:linear-gradient(160deg,#1E0044,#90007B)}
+.c2{background:linear-gradient(170deg,#2D0060,#4A1A8C)}
+.c3{background:linear-gradient(160deg,#E4C767,#B8880A);--fg:#1E0044}
+.c3 .chip{background:rgba(30,0,68,.1);border-color:rgba(30,0,68,.25)}
+.c4{background:linear-gradient(165deg,#5F0051,#1E0044)}
+.c5{background:var(--cream);--fg:#1E0044}
+.c5 .chip{background:#fff;border-color:rgba(30,0,68,.2)}
+.c6{background:linear-gradient(160deg,#1E0044,#2D0060)}
+.c7{background:linear-gradient(170deg,#90007B,#2D0060)}
+.foot{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);left:0;right:0;text-align:center;font-size:11px;letter-spacing:.2em;opacity:.55;text-transform:uppercase;z-index:4;color:#fff;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="story">
+<div id="bars"></div>
+
+<section class="slide c1 on">
+<div class="k">Rule of Law Club of Makerere</div>
+<div class="big m">2026<br>Wrapped.</div>
+<p class="p">A new leadership, and the year we built a club’s voice from scratch. Tap to begin.</p>
+<div class="mot">In lege Speramus</div>
+</section>
+
+<section class="slide c2">
+<div class="k">12 May</div>
+<div class="big m">Just a logo.</div>
+<p class="p">That was the plan. Then one logo became a letterhead, a newsroom and a whole communications office.</p>
+</section>
+
+<section class="slide c3">
+<div class="k">The first two months</div>
+<div class="big n"><span data-n="12" data-s="+">12+</span></div>
+<div class="h">pieces of work.</div>
+<div class="chips">
+<div class="chip"><b>92nd Guild Budget</b>Legal analysis and a call for student submissions.</div>
+<div class="chip"><b>Joint statement</b>With MUMSA and MUPSA on medical intern allowances.</div>
+<div class="chip"><b>Legal Note on arrests</b>Updated through 2 July, covering the UPDF Amendment Act 2025.</div>
+</div>
+<p class="p s">Plus a sports law note, a Mwesigye v UCU case digest, a sexual harassment advisory and a statement on the abduction of Erias Lukwago.</p>
+</section>
+
+<section class="slide c4">
+<div class="k">Your legal genres</div>
+<div class="big n"><span data-n="7">7</span></div>
+<div class="h">genres on the playlist.</div>
+<div class="tags">
+<div class="tag">Constitutional and human rights</div>
+<div class="tag">Telecoms and regulation</div>
+<div class="tag">Sports law</div>
+<div class="tag">Student welfare</div>
+<div class="tag">Data protection</div>
+<div class="tag">Legal research and AI</div>
+<div class="tag">Moot advocacy</div>
+</div>
+<p class="p s">Wrapped usually ranks them. We refuse to pick a favourite.</p>
+</section>
+
+<section class="slide c5">
+<div class="k">The weekly quiz</div>
+<div class="big"><span data-n="10">10</span></div>
+<div class="h">questions, every week.</div>
+<p class="p">Over 100 topics tracked so nothing repeats. House rule: if the right answer is the longest one, the question goes in the bin.</p>
+</section>
+
+<section class="slide c6">
+<div class="k">On repeat</div>
+<div class="h" style="margin:0">The pieces we kept coming back to.</div>
+<div class="chips">
+<div class="chip"><b>The weekly quiz</b>Rebuilt until it was properly hard.</div>
+<div class="chip"><b>Legal Note on arrests</b>Updated through 2 July.</div>
+<div class="chip"><b>Sports Law Note</b>Revised against the newest FIFA code.</div>
+<div class="chip"><b>UCC WiFi brief</b>Rebuilt around member submissions.</div>
+</div>
+</section>
+
+<section class="slide c7">
+<div class="k">Evenings and welcomes</div>
+<div class="big m">Movie night.<br>Poetry night.</div>
+<div class="chips">
+<div class="chip"><b>WOLA movie night</b>We partnered on the quiz.</div>
+<div class="chip"><b>Poetry night</b>A different kind of evening for the Club.</div>
+<div class="chip"><b>Welcome, Year Ones</b>We missed the mic, not the moment: a welcome poster and a quiz built from the Year One syllabus.</div>
+</div>
+</section>
+
+<section class="slide c2">
+<div class="k">Our members, competing</div>
+<div class="big n"><span data-n="2">2</span></div>
+<div class="h">moots entered, two first runners-up finishes.</div>
+<div class="chips">
+<div class="chip"><b>Inaugural National Sports Arbitration Moot</b>Best Overall Memorial and the highest marks in the preliminaries.</div>
+<div class="chip"><b>35th Christof Heyns Moot, Abidjan</b>Representing Makerere School of Law: Best Written Memorial and the highest preliminary score.</div>
+</div>
+<p class="p s">Competitors, not hosts. Proud all the same.</p>
+</section>
+
+<section class="slide c3">
+<div class="k">Out of 200 oralists</div>
+<div class="big m">5th &amp;<br>7th.</div>
+<div class="h">Mayanja Owen and Conrad Akesigaruhanga.</div>
+<p class="p">One former Vice President, one serving Legal Writer. Both ours.</p>
+</section>
+
+<section class="slide c6">
+<div class="k">How a note gets made</div>
+<div class="h" style="margin:0">Four steps, every time.</div>
+<div class="chips">
+<div class="chip"><b>1. Ask the legal question</b>Not the story.</div>
+<div class="chip"><b>2. Primary source first</b>The statute, the judgment, the gazette.</div>
+<div class="chip"><b>3. Write it neutral</b>Explain the law. Do not characterise anyone.</div>
+<div class="chip"><b>4. Second pair of eyes</b>Legal Writing Editor review, Chairperson sign-off.</div>
+</div>
+<p class="p s">Caught along the way: a survey that didn’t cover Uganda, a rule book with a newer edition in force, and a case cited for a point it never decided.</p>
+</section>
+
+<section class="slide c4">
+<div class="k">Invited and involved</div>
+<div class="big n"><span data-n="3">3</span></div>
+<div class="h">stages beyond our campus.</div>
+<div class="chips">
+<div class="chip"><b>ULS Rule of Law Week</b>Invited as a guest speaker on youth civic space.</div>
+<div class="chip"><b>IUIU Kampala Campus</b>Invited by the IUIU Law Society to facilitate a session on ULII and AI tools.</div>
+<div class="chip"><b>Inaugural inter-school moot</b>We coached, ushered and clerked alongside Cavendish University’s Rule of Law Club. The Gayaza girls we coached formed a team and won it.</div>
+</div>
+</section>
+
+<section class="slide c5">
+<div class="k">Our community</div>
+<div class="big n"><span data-p="~" data-n="270">~270</span></div>
+<div class="h">people around the Club.</div>
+<p class="p">Everyone who reads, follows, submits and shows up.</p>
+</section>
+
+<section class="slide c3">
+<div class="k">29 October 2026 · Inaugural edition</div>
+<div class="h" style="margin:0">The Data Protection Dialogue.</div>
+<p class="p s">Convened by DPO Privacy Centre (East Africa) and co-organised by the Rule of Law Club, which mobilised the students. Our President opened the morning in the School of Law’s Lower Auditorium.</p>
+<div class="chips">
+<div class="chip"><b>Baker Birikujja, PDPO</b>Keynote from the National Personal Data Protection Director.</div>
+<div class="chip"><b>Anthony Asiimwe, ULS</b>Keynote from the Vice President on when online speech becomes a crime.</div>
+<div class="chip"><b>A panel of four</b>H&amp;G Advocates, FDPPU, Pollicy and the PDPO, moderated by Kityo Martin.</div>
+</div>
+</section>
+
+<section class="slide c4">
+<div class="k">In the room</div>
+<div class="big n"><span data-n="87">87</span></div>
+<div class="h">signed the register.</div>
+<div class="chips">
+<div class="chip"><b>119</b>registered online.</div>
+<div class="chip"><b>8 universities and the Law Development Centre</b>Students made up 82% of the room.</div>
+</div>
+</section>
+
+<section class="slide c5">
+<div class="k">Student research</div>
+<div class="big n"><span data-n="13">13</span></div>
+<div class="h">essays from 6 universities.</div>
+<p class="p">Five writers defended their work in front of the room. First place: Welo Eric Ocan of Kabale University. Their essays will be published once revised.</p>
+<p class="p s">Next: an annual dialogue that travels to other universities. Planning is under way.</p>
+</section>
+
+<section class="slide c6">
+<div class="k">Top collaborator</div>
+<div class="h" style="margin:0">Partners who made it bigger.</div>
+<div class="chips">
+<div class="chip hero"><b>Uganda Law Society</b>Our top collaborator and most important partner.</div>
+</div>
+<div class="tags">
+<div class="tag">DPO Privacy Centre (East Africa)</div>
+<div class="tag">Personal Data Protection Office Uganda</div>
+<div class="tag">Pollicy</div>
+<div class="tag">Forum for Data Protection Practitioners Uganda</div>
+<div class="tag">Konrad-Adenauer-Stiftung Uganda</div>
+<div class="tag">Makerere School of Law</div>
+<div class="tag">Islamic University in Uganda (IUIU)</div>
+<div class="tag">WOLA</div>
+<div class="tag">Makerere Gavel Club</div>
+<div class="tag">Debate Union</div>
+<div class="tag">Makerere Ministry of Justice</div>
+<div class="tag">MUMSA</div>
+<div class="tag">MUPSA</div>
+<div class="tag">Makerere Moot Society</div>
+<div class="tag">Cavendish University Rule of Law Club</div>
+<div class="tag">Adijust (new)</div>
+</div>
+</section>
+
+<section class="slide c7">
+<div class="k">Data justice</div>
+<div class="big m">On TikTok.</div>
+<p class="p">With our new partner Adijust, we’re taking data rights to where students already scroll: a data justice campaign in short, clear videos.</p>
+<div class="chips">
+<div class="chip"><b>New partner</b>Adijust</div>
+</div>
+</section>
+
+<section class="slide c5">
+<div class="k">Your 2026 receipt</div>
+<div class="h" style="margin:0">Rule of Law Club</div>
+<div class="rc">
+<div><span>Pieces of work</span><span>12+</span></div>
+<div><span>Legal genres</span><span>7</span></div>
+<div><span>Quiz questions a week</span><span>10</span></div>
+<div><span>Moots entered</span><span>2</span></div>
+<div><span>First runners-up</span><span>2</span></div>
+<div><span>Stages beyond campus</span><span>3</span></div>
+<div><span>Dialogue, in the room</span><span>87</span></div>
+<div><span>Community</span><span>~270</span></div>
+<div><span>Em dashes used</span><span>0</span></div>
+<div><span>Top Latin phrase</span><span>In lege Speramus</span></div>
+<div><span>Total</span><span>One busy year</span></div>
+</div>
+</section>
+
+<section class="slide c1">
+<div class="k">Your Wrapped personality</div>
+<div class="big m">The Verifier.</div>
+<p class="p">Slow to post, hard to fool. Waits for the facts, reads past the headnote, and explains the law instead of picking a side.</p>
+<div class="tags">
+<div class="tag">Cites the section</div>
+<div class="tag">Waits for the facts</div>
+<div class="tag">Reads the judgment</div>
+</div>
+</section>
+
+<section class="slide c6" data-hold="1">
+<div class="k">One last question</div>
+<div class="h" style="margin:0">Which maxim means “hear the other side”?</div>
+<div class="opts">
+<button>Res ipsa loquitur</button>
+<button>Nemo judex in causa sua</button>
+<button data-c="1">Audi alteram partem</button>
+<button>Ejusdem generis</button>
+</div>
+<p class="p s" id="fb">Tap an answer.</p>
+</section>
+
+<section class="slide c4">
+<div class="k">Our word of 2026</div>
+<div class="big m">Verify.</div>
+<p class="p">Thank you to every member and partner who showed up, wrote, checked and argued. See you in 2027.</p>
+<div class="tags">
+<div class="tag">X: @MakRuleofLaw</div>
+<div class="tag">LinkedIn</div>
+<div class="tag">makereruleoflaw@gmail.com</div>
+</div>
+<div class="mot">In lege Speramus</div>
+</section>
+
+<div class="foot">Rule of Law Club of Makerere</div>
+</div>
+<script>
+const S=[...document.querySelectorAll('.slide')],B=document.getElementById('bars');
+let i=0,timer;
+S.forEach(()=>{const b=document.createElement('div');b.className='bar';b.innerHTML='<i></i>';B.appendChild(b)});
+const bars=[...B.children];
+function count(el){const n=+el.dataset.n,t0=performance.now(),p0=el.dataset.p||'',s0=el.dataset.s||'';
+ (function f(t){const p=Math.min(1,(t-t0)/900);el.textContent=p0+Math.round(n*(1-Math.pow(1-p,3)))+s0;if(p<1)requestAnimationFrame(f)})(t0)}
+function go(n){
+ i=Math.max(0,Math.min(S.length-1,n));
+ S.forEach((s,k)=>s.classList.toggle('on',k===i));
+ bars.forEach((b,k)=>{b.className='bar';void b.offsetWidth;b.className='bar'+(k<i?' done':k===i?' cur':'')});
+ S[i].querySelectorAll('[data-n]').forEach(count);
+ clearTimeout(timer);
+ if(!S[i].dataset.hold&&i<S.length-1)timer=setTimeout(()=>go(i+1),9000);
+}
+go(0);
+let sx=null;
+const st=document.getElementById('story');
+st.addEventListener('pointerdown',e=>{sx=e.clientX});
+st.addEventListener('pointerup',e=>{
+ if(sx===null)return;
+ const d=e.clientX-sx;sx=null;
+ if(Math.abs(d)>50){d<0?go(i+1):go(i-1);return}
+ const r=st.getBoundingClientRect();
+ (e.clientX-r.left)<r.width*0.35?go(i-1):go(i+1);
+});
+document.addEventListener('keydown',e=>{
+ if(['ArrowRight',' '].includes(e.key))go(i+1);
+ if(e.key==='ArrowLeft')go(i-1);
+});
+const fb=document.getElementById('fb'),ob=[...document.querySelectorAll('.opts button')];
+ob.forEach(b=>{
+ ['pointerdown','pointerup'].forEach(ev=>b.addEventListener(ev,e=>e.stopPropagation()));
+ b.addEventListener('click',()=>{
+  const ok=b.dataset.c==='1';
+  ob.forEach(x=>{if(x.dataset.c==='1')x.classList.add('ok')});
+  if(!ok)b.classList.add('no');
+  fb.textContent=ok?'Right. Natural justice: nobody is condemned unheard.':'Not quite. It is audi alteram partem. Nemo judex is the other pillar: nobody judges their own cause.';
+ });
+});
+</script>
+</body>
+</html>
